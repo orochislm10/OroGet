@@ -1,0 +1,8 @@
+# Built programs and what they need beside them
+*.exe
+/dist/
+
+# Never publish: settings of a running OroGet hold a local token and key
+state.json
+log.txt
+crash.txt

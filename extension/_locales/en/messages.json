@@ -1,0 +1,8 @@
+{
+ "name": {
+  "message": "OroGet Download Helper"
+ },
+ "desc": {
+  "message": "Finds video, music and files on web pages and hands them to OroGet."
+ }
+}
